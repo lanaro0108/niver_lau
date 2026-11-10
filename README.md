@@ -1,8 +1,4 @@
-# niver_lau
-
-# Aliyya — Feliz Aniversário
-
-Reprodução das três telas do arquivo `aliyya (Community).fig`, incluindo o fluxo de protótipo original:
+# Lau — Feliz Aniversário
 
 1. `#abertura` — personagem e envelope.
 2. `#aniversario` — cartão “FELIZ ANIVERSÁRIO!”.
