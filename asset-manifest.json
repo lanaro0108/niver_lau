@@ -1,0 +1,257 @@
+[
+  {
+    "node": "12:4",
+    "name": "sparkles",
+    "file": "assets/icon-12-4.svg",
+    "width": 48.000003814697266,
+    "height": 48.000003814697266
+  },
+  {
+    "node": "12:7",
+    "name": "sparkles",
+    "file": "assets/icon-12-7.svg",
+    "width": 56,
+    "height": 56
+  },
+  {
+    "node": "12:10",
+    "name": "heart",
+    "file": "assets/icon-12-10.svg",
+    "width": 63.999996185302734,
+    "height": 63.999996185302734
+  },
+  {
+    "node": "12:13",
+    "name": "heart",
+    "file": "assets/icon-12-13.svg",
+    "width": 40.000003814697266,
+    "height": 40.000003814697266
+  },
+  {
+    "node": "12:16",
+    "name": "cloud-sun-rain",
+    "file": "assets/icon-12-16.svg",
+    "width": 90,
+    "height": 90
+  },
+  {
+    "node": "12:20",
+    "name": "ribbon",
+    "file": "assets/icon-12-20.svg",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "node": "12:23",
+    "name": "ribbon",
+    "file": "assets/icon-12-23.svg",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "node": "12:35",
+    "name": "party-popper",
+    "file": "assets/icon-12-35.svg",
+    "width": 120,
+    "height": 120
+  },
+  {
+    "node": "12:38",
+    "name": "party-popper",
+    "file": "assets/icon-12-38.svg",
+    "width": 120,
+    "height": 120
+  },
+  {
+    "node": "12:151",
+    "name": "cake-slice",
+    "file": "assets/icon-12-151.svg",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "node": "14:141",
+    "name": "heart",
+    "file": "assets/icon-14-141.svg",
+    "width": 40.000003814697266,
+    "height": 40.000003814697266
+  },
+  {
+    "node": "14:153",
+    "name": "party-popper",
+    "file": "assets/icon-14-153.svg",
+    "width": 120,
+    "height": 120
+  },
+  {
+    "node": "14:156",
+    "name": "party-popper",
+    "file": "assets/icon-14-156.svg",
+    "width": 120,
+    "height": 120
+  },
+  {
+    "node": "14:168",
+    "name": "sparkles",
+    "file": "assets/icon-14-168.svg",
+    "width": 48.000003814697266,
+    "height": 48.000003814697266
+  },
+  {
+    "node": "14:171",
+    "name": "sparkles",
+    "file": "assets/icon-14-171.svg",
+    "width": 56,
+    "height": 56
+  },
+  {
+    "node": "14:177",
+    "name": "cloud-sun-rain",
+    "file": "assets/icon-14-177.svg",
+    "width": 90,
+    "height": 90
+  },
+  {
+    "node": "14:180",
+    "name": "heart",
+    "file": "assets/icon-14-180.svg",
+    "width": 63.999996185302734,
+    "height": 63.999996185302734
+  },
+  {
+    "node": "17:282",
+    "name": "party-popper",
+    "file": "assets/icon-17-282.svg",
+    "width": 120,
+    "height": 120
+  },
+  {
+    "node": "17:285",
+    "name": "party-popper",
+    "file": "assets/icon-17-285.svg",
+    "width": 120,
+    "height": 120
+  },
+  {
+    "node": "17:288",
+    "name": "sparkles",
+    "file": "assets/icon-17-288.svg",
+    "width": 48.000003814697266,
+    "height": 48.000003814697266
+  },
+  {
+    "node": "17:291",
+    "name": "sparkles",
+    "file": "assets/icon-17-291.svg",
+    "width": 48.000003814697266,
+    "height": 48.000003814697266
+  },
+  {
+    "node": "17:294",
+    "name": "heart",
+    "file": "assets/icon-17-294.svg",
+    "width": 63.999996185302734,
+    "height": 63.999996185302734
+  },
+  {
+    "node": "17:297",
+    "name": "heart",
+    "file": "assets/icon-17-297.svg",
+    "width": 63.999996185302734,
+    "height": 63.999996185302734
+  },
+  {
+    "node": "17:300",
+    "name": "cloud-sun-rain",
+    "file": "assets/icon-17-300.svg",
+    "width": 90,
+    "height": 90
+  },
+  {
+    "node": "17:303",
+    "name": "cloud-sun-rain",
+    "file": "assets/icon-17-303.svg",
+    "width": 90,
+    "height": 90
+  },
+  {
+    "node": "17:309",
+    "name": "heart",
+    "file": "assets/icon-17-309.svg",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "node": "17:315",
+    "name": "circle-x",
+    "file": "assets/icon-17-315.svg",
+    "width": 70,
+    "height": 70
+  },
+  {
+    "node": "17:318",
+    "name": "ribbon",
+    "file": "assets/icon-17-318.svg",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "node": "17:321",
+    "name": "sparkles",
+    "file": "assets/icon-17-321.svg",
+    "width": 40,
+    "height": 40
+  },
+  {
+    "node": "17:325",
+    "name": "heart",
+    "file": "assets/icon-17-325.svg",
+    "width": 36,
+    "height": 36
+  },
+  {
+    "node": "17:331",
+    "name": "heart",
+    "file": "assets/icon-17-331.svg",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "node": "17:333",
+    "name": "heart",
+    "file": "assets/icon-17-333.svg",
+    "width": 20,
+    "height": 20
+  },
+  {
+    "node": "17:335",
+    "name": "heart",
+    "file": "assets/icon-17-335.svg",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "node": "17:260",
+    "name": "image 3",
+    "file": "assets/character.png",
+    "width": 301,
+    "height": 301,
+    "sourceHash": "66949d1e135cf27aa5dddd82a7770c12e4182692"
+  },
+  {
+    "node": "12:112",
+    "name": "image 1",
+    "file": "assets/envelope.png",
+    "width": 320,
+    "height": 253,
+    "sourceHash": "d781d3a75087a435f0aa84eb0c6596e4f46c1167"
+  },
+  {
+    "node": "17:280",
+    "name": "image 2",
+    "file": "assets/memories.png",
+    "width": 496,
+    "height": 1478,
+    "sourceHash": "53263fdee6623f012a386d04de8895670704db15"
+  }
+]
