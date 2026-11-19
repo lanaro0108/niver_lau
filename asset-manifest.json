@@ -248,10 +248,10 @@
   },
   {
     "node": "17:280",
-    "name": "image 2",
-    "file": "assets/memories.png",
+    "name": "Montagem pessoal da galeria",
+    "file": "assets/memories-personal.png",
     "width": 496,
-    "height": 1478,
-    "sourceHash": "53263fdee6623f012a386d04de8895670704db15"
+    "height": 1476.401650618982,
+    "source": "Colagem PHOTOISM_ Verão e Carinho.png"
   }
 ]
