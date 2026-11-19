@@ -232,11 +232,11 @@
   },
   {
     "node": "17:260",
-    "name": "image 3",
-    "file": "assets/character.png",
+    "name": "Foto pessoal da abertura",
+    "file": "assets/portrait.png",
     "width": 301,
     "height": 301,
-    "sourceHash": "66949d1e135cf27aa5dddd82a7770c12e4182692"
+    "source": "Holambra.png, fornecida pelo usuário"
   },
   {
     "node": "12:112",
