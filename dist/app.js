@@ -50,8 +50,13 @@
     if (envelope.classList.contains('is-opening')) return;
     envelope.classList.add('is-opening');
     releaseHearts();
-    const [animation] = envelope.querySelector('.letter').getAnimations();
-    if (animation) await animation.finished.catch(() => {});
+    const img = envelope.querySelector('.envelope-image');
+    const [animation] = img ? img.getAnimations() : [];
+    if (animation) {
+      await animation.finished.catch(() => {});
+    } else {
+      await new Promise(resolve => setTimeout(resolve, 900));
+    }
     // A mudança de rota durante a animação cancela a abertura.
     if (envelope.classList.contains('is-opening')) location.hash = envelope.hash;
   });

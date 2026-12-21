@@ -232,17 +232,17 @@
   },
   {
     "node": "17:260",
-    "name": "Foto pessoal da abertura",
-    "file": "assets/portrait.png",
+    "name": "Personagem da abertura (Pedro no moletom de gatinho)",
+    "file": "assets/character.png",
     "width": 301,
     "height": 301,
-    "source": "Holambra.png, fornecida pelo usuário"
+    "source": "Montagem de portrait.png dentro do moletom rosa de gatinho original"
   },
   {
     "node": "12:112",
-    "name": "Envelope animado com bilhete e coração",
-    "file": "index.html",
-    "selector": ".envelope-art",
+    "name": "Envelope ilustrado clicável com corações",
+    "file": "assets/envelope.png",
+    "selector": ".envelope-image",
     "source": "assets/envelope.png"
   },
   {
