@@ -1,9 +1,9 @@
-# Lau — Feliz Aniversário
+# Feliz aniversário, Laura!
 
-1. `#abertura` — personagem e envelope.
-2. `#aniversario` — cartão “FELIZ ANIVERSÁRIO!”.
-3. `#desejos` — desejos, colagem de fotos e mensagem de amor.
+1. Em `#abertura`, toque no envelope para ver o bilhete do Pedro e os corações.
+2. Em `#aniversario`, abra o cartão para ler a mensagem de aniversário.
+3. Em `#desejos`, toque na colagem para vê-la em tela cheia. Toque na foto para alternar o zoom ou use os botões. Para voltar à mensagem, use o botão de fechar ou a tecla Esc.
 
-Site estático em `dist/`, com HTML semântico, CSS responsivo e navegação por hash. Todas as fontes e imagens são locais. Os ícones SVG mantêm as curvas, cores e dimensões dos vetores originais. Os emojis usam a família Apple especificada no arquivo. `asset-manifest.json` documenta a correspondência entre as camadas do design e os arquivos locais.
+O site é estático, com fontes e imagens locais. As animações respeitam a preferência de redução de movimento do aparelho. O arquivo `asset-manifest.json` relaciona as camadas do design aos arquivos locais.
 
 Abra `dist/index.html` no navegador, ou sirva a pasta `dist/` com qualquer servidor HTTP estático. Não há dependências nem etapa de build.

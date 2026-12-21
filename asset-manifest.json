@@ -240,18 +240,17 @@
   },
   {
     "node": "12:112",
-    "name": "image 1",
-    "file": "assets/envelope.png",
-    "width": 320,
-    "height": 253,
-    "sourceHash": "d781d3a75087a435f0aa84eb0c6596e4f46c1167"
+    "name": "Envelope animado com bilhete e coração",
+    "file": "index.html",
+    "selector": ".envelope-art",
+    "source": "assets/envelope.png"
   },
   {
     "node": "17:280",
-    "name": "Montagem pessoal da galeria",
+    "name": "Colagem de Laura e Pedro",
     "file": "assets/memories-personal.png",
-    "width": 496,
-    "height": 1476.401650618982,
-    "source": "Colagem PHOTOISM_ Verão e Carinho.png"
+    "width": 1414,
+    "height": 2000,
+    "source": "Colorful Playful Scrapbook Photo Collage Document (2).png"
   }
 ]
